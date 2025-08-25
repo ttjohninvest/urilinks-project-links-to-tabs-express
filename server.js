@@ -146,11 +146,17 @@ const a = async (url) => {
     //now #amazon will be in the bookmarks file so i can append it to #6pm in /fetchbookmarks
     console.log(`Found ${urls.length} URLs:`);
         console.log(8)
+    
+        let urls3=[]
+
+        for(let i = 0; i < urls2.length; i++) {
+          urls3.push(urls2[i].replaceAll("-","%2D"))
+        }
 
     //urls.forEach(u => console.log(u));
         console.log(9)
-if(urls2.length > 0) {
-        const resArray = removeForwardSlashes(urls2)
+if(urls3.length > 0) {
+        const resArray = removeForwardSlashes(urls3)
 
 //console.log("2 urls="+urls)
 // const obj = {
