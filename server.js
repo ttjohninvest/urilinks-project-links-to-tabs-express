@@ -16,7 +16,7 @@ app.use(express.json());
 
 const allowedOrigins = [
   'https://urilinks-project-urls-to-tabs-html.vercel.app',
-  'https://urilinks.com'
+  'https://linkiary.com'
 ];
 
 const corsOptions = {
